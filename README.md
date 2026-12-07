@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/meok-abci-bridge-mcp -->
-[![MCP Scorecard: 76/100](https://img.shields.io/badge/proofof.ai-76%2F100-5b21b6)](https://proofof.ai/scorecard/meok-abci-bridge-mcp.html)
 
 # Meok Abci Bridge MCP
 mcp-name: io.github.CSOAI-ORG/meok-abci-bridge-mcp
@@ -7,7 +6,7 @@ mcp-name: io.github.CSOAI-ORG/meok-abci-bridge-mcp
 # MEOK ABCI Bridge MCP
 
 [![MEOK AI Labs](https://img.shields.io/badge/MEOK-AI%20Labs-667eea)](https://meok.ai)
-[![EU AI Act](https://img.shields.io/badge/EU%20AI%20Act-Compliant-22c55e)](https://councilof.ai)
+[![CSOAI — Measurement, not certification](https://img.shields.io/badge/CSOAI-Measurement%2C%20not%20certification-16a34a)](https://councilof.ai/board/)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PyPI](https://img.shields.io/badge/PyPI-Install-3775a9)](https://pypi.org/project/meok_abci_bridge_mcp/)
 
@@ -92,7 +91,6 @@ MIT © [CSOAI-ORG](https://github.com/CSOAI-ORG)
 Built by [MEOK AI Labs](https://meok.ai) — trading name of CSOAI LTD, UK Companies House 16939677.
 Founder: Nicholas Templeman (`nicholas@meok.ai`).
 License: MIT.
-
 
 ## Configuration
 
